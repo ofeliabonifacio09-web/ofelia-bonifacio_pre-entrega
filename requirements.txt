@@ -1,0 +1,5 @@
+pytest
+selenium
+pytest-html
+Google Chrome
+Pip (administrador de paquetes de Python)
